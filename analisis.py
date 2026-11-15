@@ -425,4 +425,20 @@ with col11:
     st.write("🅱️**Variables numéricas**")
     st.write("- Tenure. \n - Charges Total. \n - Charges Monthly. ")
 
+st.session_state['df_churn'] = df
 
+var_seleccionadas = ['IntenetService', 
+                     'OnlineSecurity', 
+                     'OnlineBackup', 
+                     'DeviceProtection',
+                     'TechSupport',
+                      'StreamingTV', 
+                      'StreamingMovies',
+                      'Contract',
+                       'PaymentMethod',
+                        'Tenure',
+                        'ChargesTotal',
+                        'ChargesMonthly'
+                        ]
+
+st.seassion_state['features_modelo'] = var_seleccionadas
